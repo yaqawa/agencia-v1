@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LA ULTIMA APP DE VUELO</string>
+
+    <string name="status_scheduled">Programado</string>
+    <string name="status_boarding">Embarcando</string>
+    <string name="status_delayed">Retrasado</string>
+    <string name="status_arrived">Arribado</string>
+
+
+
+</resources>
